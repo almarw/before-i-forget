@@ -1,0 +1,2 @@
+# Files in /includes are only used by PHP, never opened in the browser
+Require all denied
